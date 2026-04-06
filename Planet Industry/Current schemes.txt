@@ -1,0 +1,118 @@
+Veeti Koskinen
+    Aetree I:
+        Exctraction: Non-CS Crystals
+        Producing: 
+            T1:
+                Resource:
+                    - Non-CS Crystals
+                Production:
+                    - Chiral Structures
+    Shajarleg III:
+        Exctraction: Non-CS Crystals
+        Producing: 
+            T1:
+                Resource:
+                    - Non-CS Crystals
+                Production:
+                    - Chiral Structures
+    Akila I:
+        Exctraction: Heavy Metals
+        Producing: 
+            T1:
+                Resource:
+                    - Heavy Metals
+                Production:
+                    - Toxic Metals
+            T3:
+                Resource:
+                    - Mechanical Parts
+                    - Consumer Electronics
+                Production:
+                    - Robotics
+    Akila II:
+        Exctraction: Noble Metals
+        Producing: 
+            T1:
+                Resource:
+                    - Noble Metals
+                Production:
+                    - Precious Metals
+            T2:
+                Resource:
+                    - Toxic Metals
+                    - Chiral Structures
+                Production: 
+                    - Consumer Electronics
+   Akila III:
+        Exctraction: Noble Metals
+        Producing: 
+            T1:
+                Resource:
+                    - Noble Metals
+                Production:
+                    - Precious Metals
+Harry O'Callaghan:
+    Amod I:
+        Exctraction: Base Metals
+        Producing: 
+            T1:
+                Resource:
+                    - Base Metals
+                Production:
+                    - Reactive Metals
+            T2:
+                Resource:
+                    - Toxic Metals
+                    - Chiral Structures
+                Production:
+                    - Consumer Electronics
+    Amod II:
+        Exctraction: Base Metals
+        Producing: 
+            T1:
+                Resource:
+                    - Base Metals
+                Production:
+                    - Reactive Metals
+            T2:
+                Resource:
+                    - Reactive Metals
+                    - Precious Metals
+                Production:
+                    - Mechanical Parts
+    Amod III:
+        Exctraction: Aqueous Liquids
+        Producing: 
+            T1:
+                Resource:
+                    - Aqueous Liquids
+                Production:
+                    - Water
+            T2:
+                Resource:
+                    - Reactive Metals
+                    - Water
+                Production:
+                    - Water-Cooled CPU
+    Amod IX:
+        Exctraction: Ionic Solutions
+        Producing: 
+            T1:
+                Resource:
+                    - Ionic Solutions
+                Production:
+                    - Electrolytes
+            T2:
+                Resource:
+                    - Toxic Metals
+                    - Precious Metals
+                Production:
+                    - Enriched Uranium
+    Amod X:
+        Exctraction: Heavy Metals
+        Producing: 
+            T1:
+                Resource:
+                    - Heavy Metals
+                Production:
+                    - Toxic Metals
